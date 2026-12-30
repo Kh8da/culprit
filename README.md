@@ -8,8 +8,8 @@
 
 <br>
 
-**culprit** turns a play session into a verdict: what caused each stutter and lag spike, the evidence, and what
-to do about it.
+**culprit** looks at a play session and tells you what caused each stutter and lag spike, with the evidence and
+what to do about it.
 
 > **Status: work in progress.** The analysis engine, the app and its report screens are built and tested. The
 > Windows recorder that collects the data during a real game isn't written yet, so this build shows reports and
@@ -29,8 +29,8 @@ to do about it.
 
 - **Stutters.** Every second, each possible cause is either active or not: another app in a CPU or disk burst,
   the CPU maxed out or slowed down, RAM or GPU memory full, the GPU throttling. A cause is only blamed when it
-  is active far more often during stutters than the rest of the time, so an app that is always a little busy
-  never gets blamed for hitches it didn't cause. When nothing stands out, the frame's own CPU and GPU time tell
+  is active far more often during stutters than the rest of the time, so an app that's always a little busy
+  doesn't get blamed for hitches it didn't cause. When nothing stands out, the frame's own CPU and GPU time tell
   shader-compile hitches from heavy GPU frames.
 - **Lag.** The router, the provider's first hop and the game server are pinged side by side. If the router is
   slow too, the trouble is your home network or Wi-Fi. If only the provider's hop is slow, it's the provider.
@@ -39,12 +39,12 @@ to do about it.
 - **What it ignores.** The slow frames right after alt-tabbing back in, loading screens, the server going
   quiet when a match ends, and single stray pings that routers drop on purpose.
 
-## Fast on purpose
+## Speed
 
 - A three-hour session at 240 fps (2.6 million frames, 120 background apps) is analyzed in under half a second.
 - The app is plain HTML, CSS and JavaScript with canvas charts and no framework. The release binary is about
   4.6 MB.
-- Reports are sent to the screen as the saved bytes, never decoded and re-encoded on the way.
+- Reports go to the screen as the saved bytes, without being decoded and re-encoded on the way.
 
 ## Layout
 
