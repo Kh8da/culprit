@@ -8,7 +8,7 @@
 
 <br>
 
-**culprit** looks at a play session and tells you what caused each stutter and lag spike, with the evidence and
+**culprit** is a Windows app that looks at a play session and tells you what caused each stutter and lag spike, with the evidence and
 what to do about it.
 
 > **Status: work in progress.** The analysis engine, the app and its report screens are built and tested. The
@@ -38,6 +38,22 @@ what to do about it.
   checked first.
 - **What it ignores.** The slow frames right after alt-tabbing back in, loading screens, the server going
   quiet when a match ends, and single stray pings that routers drop on purpose.
+
+## Questions and answers
+
+### Why does my game stutter?
+
+Usually because another app, a full CPU, full memory or the graphics card held up a few frames. culprit checks each of
+these against the moments that stuttered and names the one that fits.
+
+### Is my lag caused by my Wi-Fi or by the server?
+
+culprit pings your router, your provider and the game server side by side. If the router is slow too, it's your home
+network or Wi-Fi. If only the server is slow, it's the server or the route to it.
+
+### Can I use it now?
+
+Not yet. It shows reports and an example, but it can't record a game yet, and there's no download.
 
 ## Speed
 
@@ -73,6 +89,15 @@ npx http-server -p 8765 -s .
 
 Then open `http://127.0.0.1:8765/ui/index.html`. Add `?record` to the address to try the live view with fake
 data. `node ui-dev/check.js` walks through every screen in Chromium and fails on any error.
+
+## More from Kh8da
+
+- [Lyric Status](https://github.com/Kh8da/lyric-status): live song lyrics on your Discord profile
+- [Snap](https://github.com/Kh8da/Snap): a tiny screenshot tool for Windows
+- [Lurk](https://github.com/Kh8da/lurk): watches Twitch for you and claims the drops
+- [unhidden](https://github.com/Kh8da/unhidden): a Steam account switcher that shows the accounts Steam hides
+- [freezetime](https://github.com/Kh8da/freezetime): pauses your music when a CS2 round goes live
+- [BestMessageLogger](https://github.com/Kh8da/BestMessageLogger): a Vencord plugin that shows deleted and edited Discord messages
 
 ## License
 
